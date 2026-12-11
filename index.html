@@ -466,7 +466,7 @@ async function decryptData(encryptObj, password) {
     return null;
   }
 }
-//主程序
+// 主程序
 const B32CHARS = "ABCDEFGHIJKLMNOPQRSTUVWXYZ234567";
 let currentCode = "";
 function base32Decode(s){
@@ -547,7 +547,7 @@ async function exportBackup() {
     alert("暂无账号，无法导出");
     return;
   }
-  const pwd = prompt("设置备份加密密码\n忘记密码备份将永久无法恢复！");
+  const pwd = prompt("设置备份加密密码\n忘记密码备份将永久无法恢复");
   if(pwd === null || pwd.trim() === "") return;
   try {
     const encryptResult = await encryptData(data, pwd.trim());
