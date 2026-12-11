@@ -1,7 +1,7 @@
 # TOTP‑2FA
 纯静态浏览器端TOTP二次验证码生成工具，无需后端，所有运算在浏览器本地完成
 
-## 预览
+## 现成的网站
 https://code-2fa.netlify.app
 
 ## 功能特性
@@ -13,7 +13,7 @@ https://code-2fa.netlify.app
 6. 单条账号删除，验证码复制
 
 ## 部署要求
-本工具依赖浏览器`crypto.subtle`安全密码学API，**必须运行在HTTPS环境或者本机localhost HTTP环境**
+工具依赖浏览器`crypto.subtle`安全密码学API，**必须运行在HTTPS环境或者本机localhost HTTP环境**
 - 推荐部署平台: Netlify、GitHub Pages，平台默认提供HTTPS
 - 本地调试（仅本机127.0.0.1访问加密功能可用，局域网其他设备http访问加密API失效）：
 ```bash
